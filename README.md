@@ -1,8 +1,8 @@
-# 🩺 Sistema de Detecção de Apneia do Sono
+# Sistema de Detecção de Apneia do Sono
 
 Sistema de machine learning para detecção automática de apneia do sono através de análise de áudio noturno usando técnicas de processamento de sinais e redes neurais CNN+LSTM.
 
-## 🎯 O QUE FAZ
+##  O QUE FAZ
 
 **ENTRADA**: Arquivo de áudio .wav (gravação noturna)
 **SAÍDA**: Diagnóstico automático (APNEIA DETECTADA ou NORMAL) + nível de confiança
@@ -14,7 +14,7 @@ Este projeto implementa um classificador binário que:
 - ✅ Identifica presença ou ausência de apneia do sono
 - ✅ Fornece métricas de confiança e recomendações clínicas
 
-## ⚡ INÍCIO RÁPIDO - 3 PASSOS
+##  INÍCIO RÁPIDO - 3 PASSOS
 
 ### **GOOGLE COLAB/JUPYTER**
 
