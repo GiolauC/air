@@ -27,7 +27,7 @@ Este projeto implementa um classificador binário que:
 !pip install librosa tensorflow scikit-learn soundfile matplotlib seaborn tqdm
 
 # Clonar projeto (ou fazer upload dos arquivos)
-!git clone https://github.com/seu-usuario/air.git
+!git clone https://github.com/GiolauC/air.git
 %cd air
 
 # Executar demonstração completa
@@ -106,7 +106,7 @@ import zipfile
 # Faça upload do projeto como ZIP ou clone do GitHub
 # uploaded = files.upload()  # Para upload manual
 # OU
-!git clone https://github.com/seu-repositorio/air.git
+!git clone https://github.com/GiolauC/air.git
 %cd air
 
 # Célula 3: Demonstração rápida
