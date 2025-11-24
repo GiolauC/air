@@ -1,0 +1,17 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "auc_roc": 1.0,
+  "training_time": 306.487495,
+  "model_parameters": 388993,
+  "dataset_size": 3000,
+  "test_samples": 450,
+  "true_negatives": 225,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "true_positives": 225,
+  "specificity": 1.0,
+  "sensitivity": 1.0
+}
